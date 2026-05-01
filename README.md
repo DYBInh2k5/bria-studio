@@ -1,5 +1,7 @@
 # Bria AI Studio
 
+🚀 **Live demo:** [https://neon-gelato-3e15e6.netlify.app](https://neon-gelato-3e15e6.netlify.app)
+
 A full-featured web app for AI image generation and editing, powered by the [Bria AI API](https://platform.bria.ai).
 
 ## Features
